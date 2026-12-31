@@ -1,0 +1,51 @@
+SPECTER Protocol License
+
+Copyright (c) 2026 Kuester-Kamara Investment LLC
+
+All rights reserved.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this specification and associated documentation files (the
+"Specification"), to read, reference, and cite the Specification,
+subject to the following conditions:
+
+1. ATTRIBUTION: Any reference to or citation of this Specification must
+   include clear attribution to Kuester-Kamara Investment LLC and a link
+   to the original repository.
+
+2. NO IMPLEMENTATION WITHOUT LICENSE: Implementation of the SPECTER
+   protocol, in whole or in part, in any software, hardware, or system
+   requires prior written permission from Kuester-Kamara Investment LLC.
+   This includes but is not limited to:
+   - Software libraries or applications implementing any portion of the
+     protocol
+   - Hardware devices designed to operate according to this specification
+   - Services that utilize the protocol's methods, data structures, or
+     algorithms
+   - Training datasets, models, or AI systems derived from this
+     specification
+
+3. NO DERIVATIVE WORKS: Creation of derivative specifications, modified
+   versions, or extensions of this protocol requires prior written
+   permission from Kuester-Kamara Investment LLC.
+
+4. NO COMMERCIAL USE: Commercial use of this Specification in any form
+   requires prior written permission from Kuester-Kamara Investment LLC.
+
+5. NO REDISTRIBUTION OF MODIFIED COPIES: Redistribution of modified
+   versions of this Specification is prohibited without prior written
+   permission.
+
+6. UNMODIFIED REDISTRIBUTION: Redistribution of unmodified copies of this
+   Specification is permitted provided that this license notice and
+   copyright notice are included in all copies.
+
+THE SPECIFICATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SPECIFICATION OR THE USE OR OTHER DEALINGS IN THE SPECIFICATION.
+
+For licensing inquiries: legal@kuester-kamara.com
