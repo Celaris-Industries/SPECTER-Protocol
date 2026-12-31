@@ -4,7 +4,7 @@
 
 A distributed passive signals intelligence protocol for mesh-networked nodes. SPECTER enables a network of low-cost SDR-equipped devices to collaboratively detect, classify, triangulate, and track RF emitters across an operational area without any node revealing its own position, using zero-knowledge cryptographic proofs for collaborative geolocation.
 
-SPECTER is a companion protocol to [VEIL](https://github.com/YOUR_USERNAME/veil-protocol) and a core subsystem of [BLACKLINK OS](https://github.com/YOUR_USERNAME/blacklink-os), developed by Kuester-Kamara Investment LLC.
+SPECTER is a companion protocol to [VEIL](https://github.com/Celaris-Industries/Verified-Encrypted-Intelligence-Layer) and a core subsystem of [BLACKLINK OS](https://github.com/Celaris-Industries/BLACKLINK-OS), developed by Kuester-Kamara Investment LLC.
 
 ---
 
